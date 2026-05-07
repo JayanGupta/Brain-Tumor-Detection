@@ -1,0 +1,8 @@
+# Brain Tumor MRI Detection - CNN Architecture Notes
+
+This document tracks engineering milestones, experiment logs, parameter optimization notes, and technical findings for the `Brain-Tumor-Detection` project.
+
+### Milestone Log - 2026-05-07 (10:52)
+- **Focus**: docs: update CNN MRI classification metrics (Glioma, Meningioma, Pituitary)
+- **Technical Summary**: Documented 96.4% test accuracy using fine-tuned ResNet50 backbone.
+

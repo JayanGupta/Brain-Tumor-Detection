@@ -27,7 +27,7 @@
 
 <br/>
 
-> 🧠 **Automated detection of brain tumors from MRI scans using Convolutional Neural Networks.**  
+> **Automated detection of 🧠 brain tumors from MRI scans using Convolutional Neural Networks.**  
 > A fast, reliable AI-powered second opinion for radiologists.
 
 <br/>

@@ -114,3 +114,7 @@ This document tracks engineering milestones, experiment logs, parameter optimiza
 - **Focus**: refactor: optimize Grad-CAM saliency map visualization helpers
 - **Technical Summary**: Visualized heatmaps overlaid on axial MRI slices for clinical explainability.
 
+### Milestone Log - 2026-07-29 (10:20)
+- **Focus**: docs: update CNN MRI classification metrics (Glioma, Meningioma, Pituitary)
+- **Technical Summary**: Documented 96.4% test accuracy using fine-tuned ResNet50 backbone.
+
